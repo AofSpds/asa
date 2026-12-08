@@ -36,11 +36,11 @@ nav label{flex:none;cursor:pointer;white-space:nowrap;padding:12px;font-size:.93
 nav label:hover{color:var(--fg);background:rgba(255,255,255,.04)}
 #t-c-tab-1-start:checked~#s-c-tab-1-start{display:block}#t-c-tab-1-start:checked~nav label[for=t-c-tab-1-start]{color:var(--fg);font-weight:700;box-shadow:inset 0 -3px 0 var(--accent)}#t-c-tab-1-start:focus-visible~nav label[for=t-c-tab-1-start]{outline:2px solid var(--focus);outline-offset:-2px}
 #t-c-tab-2-draft:checked~#s-c-tab-2-draft{display:block}#t-c-tab-2-draft:checked~nav label[for=t-c-tab-2-draft]{color:var(--fg);font-weight:700;box-shadow:inset 0 -3px 0 var(--accent)}#t-c-tab-2-draft:focus-visible~nav label[for=t-c-tab-2-draft]{outline:2px solid var(--focus);outline-offset:-2px}
-#t-c-tab-3-words:checked~#s-c-tab-3-words{display:block}#t-c-tab-3-words:checked~nav label[for=t-c-tab-3-words]{color:var(--fg);font-weight:700;box-shadow:inset 0 -3px 0 var(--accent)}#t-c-tab-3-words:focus-visible~nav label[for=t-c-tab-3-words]{outline:2px solid var(--focus);outline-offset:-2px}
 #t-c-tab-4-protocol:checked~#s-c-tab-4-protocol{display:block}#t-c-tab-4-protocol:checked~nav label[for=t-c-tab-4-protocol]{color:var(--fg);font-weight:700;box-shadow:inset 0 -3px 0 var(--accent)}#t-c-tab-4-protocol:focus-visible~nav label[for=t-c-tab-4-protocol]{outline:2px solid var(--focus);outline-offset:-2px}
 #t-c-tab-5-session:checked~#s-c-tab-5-session{display:block}#t-c-tab-5-session:checked~nav label[for=t-c-tab-5-session]{color:var(--fg);font-weight:700;box-shadow:inset 0 -3px 0 var(--accent)}#t-c-tab-5-session:focus-visible~nav label[for=t-c-tab-5-session]{outline:2px solid var(--focus);outline-offset:-2px}
 #t-tree:checked~#s-tree{display:block}#t-tree:checked~nav label[for=t-tree]{color:var(--fg);font-weight:700;box-shadow:inset 0 -3px 0 var(--accent)}#t-tree:focus-visible~nav label[for=t-tree]{outline:2px solid var(--focus);outline-offset:-2px}
 #t-conflicts:checked~#s-conflicts{display:block}#t-conflicts:checked~nav label[for=t-conflicts]{color:var(--fg);font-weight:700;box-shadow:inset 0 -3px 0 var(--accent)}#t-conflicts:focus-visible~nav label[for=t-conflicts]{outline:2px solid var(--focus);outline-offset:-2px}
+#t-c-tab-3-words:checked~#s-c-tab-3-words{display:block}#t-c-tab-3-words:checked~nav label[for=t-c-tab-3-words]{color:var(--fg);font-weight:700;box-shadow:inset 0 -3px 0 var(--accent)}#t-c-tab-3-words:focus-visible~nav label[for=t-c-tab-3-words]{outline:2px solid var(--focus);outline-offset:-2px}
 #u-c-tab-4-protocol-1:checked~#v-c-tab-4-protocol-1{display:block}#u-c-tab-4-protocol-1:checked~.subnav label[for=u-c-tab-4-protocol-1]{color:var(--fg);font-weight:700;background:var(--pill);box-shadow:inset 0 -2px 0 var(--accent)}#u-c-tab-4-protocol-1:focus-visible~.subnav label[for=u-c-tab-4-protocol-1]{outline:2px solid var(--focus);outline-offset:-2px}
 #u-c-tab-4-protocol-2:checked~#v-c-tab-4-protocol-2{display:block}#u-c-tab-4-protocol-2:checked~.subnav label[for=u-c-tab-4-protocol-2]{color:var(--fg);font-weight:700;background:var(--pill);box-shadow:inset 0 -2px 0 var(--accent)}#u-c-tab-4-protocol-2:focus-visible~.subnav label[for=u-c-tab-4-protocol-2]{outline:2px solid var(--focus);outline-offset:-2px}
 #u-c-tab-4-protocol-3:checked~#v-c-tab-4-protocol-3{display:block}#u-c-tab-4-protocol-3:checked~.subnav label[for=u-c-tab-4-protocol-3]{color:var(--fg);font-weight:700;background:var(--pill);box-shadow:inset 0 -2px 0 var(--accent)}#u-c-tab-4-protocol-3:focus-visible~.subnav label[for=u-c-tab-4-protocol-3]{outline:2px solid var(--focus);outline-offset:-2px}
@@ -210,16 +210,16 @@ section.doc .md p{color:var(--fg)}
 section.doc hr{height:0;border:0;border-top:2px solid #8a9ab3;margin:28px 0}
 </style></head><body>
 <h1>ASA 아키텍트 정본</h1>
-<p class="t" id="canon-version" title="뽑은 시각">버전 23 · 12-09 03:06 (KST)</p>
+<p class="t" id="canon-version" title="뽑은 시각">버전 24 · 12-09 03:07 (KST)</p>
 
 <input type="radio" name="tab" id="t-c-tab-1-start" checked>
 <input type="radio" name="tab" id="t-c-tab-2-draft">
-<input type="radio" name="tab" id="t-c-tab-3-words">
 <input type="radio" name="tab" id="t-c-tab-4-protocol">
 <input type="radio" name="tab" id="t-c-tab-5-session">
 <input type="radio" name="tab" id="t-tree">
 <input type="radio" name="tab" id="t-conflicts">
-<nav><label for="t-c-tab-1-start">정본</label><label for="t-c-tab-2-draft">초안</label><label for="t-c-tab-3-words">불일치 확인 발화</label><label for="t-c-tab-4-protocol">프로토콜</label><label for="t-c-tab-5-session">세션</label><label for="t-tree">폴더 구조</label><label for="t-conflicts">불일치 목록</label></nav>
+<input type="radio" name="tab" id="t-c-tab-3-words">
+<nav><label for="t-c-tab-1-start">정본</label><label for="t-c-tab-2-draft">초안</label><label for="t-c-tab-4-protocol">프로토콜</label><label for="t-c-tab-5-session">세션</label><label for="t-tree">폴더 구조</label><label for="t-conflicts">불일치 목록</label><label for="t-c-tab-3-words">불일치 확인 발화</label></nav>
 <section id="s-c-tab-1-start" class="doc">
 <div class="card md"><h4>정본</h4>
 <ul><li>이 문서는 ASA 아키텍트의 정본입니다. 확정된 내용만 적습니다.</li><li>프로토콜 확정 내용은 「프로토콜」 탭, 세션 운영 확정 내용은 「세션」 탭에 나누어 적습니다.</li><li>근거가 되는 한알 말씀 원문은 「불일치 확인 발화」 탭에 모아 두었습니다.</li><li>참고 자료인 초안, 폴더 구조, 불일치 목록은 각 탭에 있습니다.</li><li>그동안 나온 설계 문서 모음은 「ASA 아키텍트 아카이브」(<code>C:/Users/&lt;user&gt;/ASA/view/architecture.html</code>)에 있습니다. 아카이브는 참고 자료이고, 기준은 이 정본입니다.</li></ul>
@@ -257,18 +257,6 @@ section.doc hr{height:0;border:0;border-top:2px solid #8a9ab3;margin:28px 0}
 <h5>9. 아직 결정되지 않은 것</h5>
 <div class="scroll"><table><tr><th class="s">#</th><th class="s">항목</th><th class="s">현재 상태</th></tr><tr><td class="s">1</td><td>(확정) ASA 폴더 이관은 새 프로토콜 step 4 뒤</td><td>12-08 23:14 답변 완료, 8절에 반영</td></tr><tr><td class="s">2</td><td class="s">「프로젝트」의 정의와 git 저장소 단위</td><td class="s">문의 예정</td></tr><tr><td class="s">3</td><td>한알이 보시는 화면 폴더 이름(<code>view</code> 또는 <code>pages</code>)</td><td class="s">기록마다 다름</td></tr><tr><td class="s">4</td><td><code>byul/</code> 최상위에 남은 도메인 폴더 8개의 이동 위치</td><td class="s">결정 전</td></tr><tr><td class="s">5</td><td class="s">별(<code>byul/</code>) 밖 폴더 이름(<code>var/</code>)</td><td class="s">결정 전</td></tr><tr><td class="s">6</td><td class="s">Pilot을 규칙 상태로 둘지</td><td class="s">결정 전</td></tr><tr><td class="s">7</td><td class="s">하위 세션 Pilot의 세부 항목 세 가지</td><td class="s">결정 전</td></tr><tr><td class="s">8</td><td>개선사항 후보의 이름, 기록 항목, lifecycle</td><td class="s">승인 대기</td></tr><tr><td class="s">9</td><td class="s">노른과 스쿨드의 업무 구분 범위</td><td class="s">문의 중</td></tr><tr><td class="s">10</td><td class="s">PC 백업 담당 역할</td><td class="s">분석 전</td></tr><tr><td class="s">11</td><td class="s">스쿨드가 맡는 각 도메인 에이전트 업무 범위</td><td class="s">12-09 말씀. 범위는 결정 전</td></tr><tr><td class="s">12</td><td class="s">각 도메인 앱의 공통 기본 구조</td><td class="s">노른이 정리함. 한알 확인 전</td></tr></table></div>
 <ul><li>7번의 세부 항목 세 가지는 ① 하위 세션의 첫 메시지 형식, ② archive된 세션에 메시지를 보낼지 여부, ③ archive 전에 heartbeat를 확인하는 방법입니다.</li><li>12번을 정리한 문서는 <code>C:/Users/&lt;user&gt;/domains/ASA/sessions/NORN/DOMAIN_APP_COMMON_STRUCTURE.md</code>입니다(12-09 00:48). 남은 질문은 git repository를 어디에 둘지 한 가지뿐이며, 노른이 노른 창에서 문의합니다.</li><li>항목별 근거는 「불일치 목록」 탭에 있습니다.</li></ul></div>
-</section>
-<section id="s-c-tab-3-words" class="doc">
-<div class="card md"><h4>불일치 확인 발화</h4>
-<ul><li>정본 작성과 불일치 확인 과정에서 한알이 말씀하신 원문을 모았습니다.</li><li>정본 탭에는 확정된 내용만 적고, 근거가 되는 발화 원문은 이 탭에 남깁니다.</li></ul>
-<h5>정본 구성</h5>
-<ul><li>12-09 00:3x: 「이건 그냥 그동안의 파변화된 설계 문서 모음으로 아키텍트 아카이브가 적절할듯 합니다.」 「하나 더 만들어서 정본을 제가 여러분과 만들겠습니다」</li><li>12-09 00:4x: 「탭에 불일치 목록 추가하세요. 그리고 폴더 구조는 있어야죠」</li><li>12-09 02:21(스쿨드 데스크): 「제 발화는 다른 탭으로 만들어서 거기다 옮기시고 정본에는 확정된 내용만 기술합니다.」</li><li>12-09 02:33(스쿨드 데스크): 「아 그러면 프로토콜 탭과 세션 탭을 만들어주세요.」</li><li>12-09 02:35(스쿨드 데스크): 「프로토콜 밑에도 탭이 있고 세션 밑에도 탭이 있습니다. / define , lifeCycle 또 뭐가 있어야 될까요?」</li><li>12-09 02:36(스쿨드 데스크): 「승인합니다.」 (프로토콜 하위 탭 5개: Define, Lifecycle, Delivery, Governance, Storage / 세션 하위 탭 5개: Define, Lifecycle, Runtime, Operations, Storage)</li><li>12-09 02:43(스쿨드 데스크): 「초안이라는게 사실 프로토콜 세션 폴더구조만 일단 디테일하게 만들면 되는것 같아요」</li><li>12-09 03:02(스쿨드 데스크): 「한알 말씀 탭은 맨 뒤로 보내주세요. &quot;불일치 확인 발화&quot; 로 바꿔주세요.」</li></ul>
-<h5>세션</h5>
-<ul><li>12-09 01:5x(스쿨드 데스크, 불일치 목록 확인): 「1. 노른은 따로 대신 삼위는 norn/ 프리픽스를 달아주세요.」 「2. 일단은 그렇게 합니다.」 「3. 네」</li><li>12-09 02:07(스쿨드 데스크, 불일치 목록 확인): 「3. 나」 「4. 가」</li><li>12-09 02:17, 02:18(스쿨드 데스크, 불일치 목록 확인): 「2. 가 가 더 낫지 않나요?」 「네」</li></ul>
-<h5>폴더</h5>
-<ul><li>12-09 02:07(스쿨드 데스크, 불일치 목록 확인): 「5. 이건 이미 확정 views 는 다른 의미로 예정되어 있음」 「6. 이미 var/ 로 확정함」</li></ul>
-<h5>규칙</h5>
-<ul><li>12-09 02:17(스쿨드 데스크, 불일치 목록 확인): 「1.가」</li><li>12-09 02:47(스쿨드 데스크, 프로토콜 Define): 「분류는 프로토콜의 종류를 뜻합니다.」</li><li>12-09 02:49(스쿨드 데스크, 프로토콜 Define): 「일단 초안 define 에 적용해보세요.」</li><li>12-09 02:53(스쿨드 데스크, 프로토콜 Define): 「이건 define 이 아닌것 같아요. / 그리고 구성요소도 있으면 좋을듯 해요.」 「1 2 3을 문단이라고 본다면 구분선이 있는게 좋겠습니다.」</li><li>12-09 02:56(스쿨드 데스크, 프로토콜 Define): 「네 반영해보세요.」</li></ul></div>
 </section>
 <section id="s-c-tab-4-protocol" class="doc">
 <div class="card md"><h4>프로토콜</h4>
@@ -439,6 +427,18 @@ section.doc hr{height:0;border:0;border-top:2px solid #8a9ab3;margin:28px 0}
 <ul><li>문서를 수정하지 않아도 되는 항목: 26번(relay)은 12-10 주식 이관과 이름 변경이 안정된 뒤, 노른이나 한알의 말씀이 있을 때 HRMS로 인계하면 해소됩니다. 44번(<code>byul/</code> 최상위 도메인 폴더)은 ASA 폴더 이관 source → target 표에 도메인 폴더의 target을 넣고 그 표로 「하라」를 받아 옮깁니다. 폴더 수는 표를 작성할 때 디스크에서 다시 집계합니다.</li><li>문서 수정 대상이 아닌 항목: 30번의 Paseo 세션 제목은 이미 「NORN/SKULD 스쿨드」입니다(12-09 00:25 스쿨드 확인). 다만 다른 세션이 받는 메시지에는 옛 이름 「NORN/SKULD/대행」이 보입니다. Paseo가 세션을 처음 열 때 저장한 이름을 쓰기 때문입니다. 노른이 확인했습니다(12-09 00:42). 세션 이름 변경으로는 이 값이 바뀌지 않고, 고치려면 세션을 새로 열어야 합니다. 현재는 그대로 두고, 받는 세션은 이름이 아니라 보낸 세션 id로 구분합니다.</li></ul>
 <h5>5. 목록에서 제외한 항목</h5>
 <ul><li>두 근거가 서로 충돌하지 않고 아직 결정되지 않은 것만 있는 항목은 제외했습니다. strn과 hmdl의 도메인 폴더, 다른 도메인 앱의 이관 순서(노른 문의 중), PC 백업 담당, 하위 세션 Pilot을 끝내는 시점과 프로토콜로 올리는 일, 「이제부터」 항목의 범위, 일정 담당과 HRMS 관련 항목, byul 최종 위치가 여기에 해당합니다. TAB_8 7-2와 7-3의 항목 가운데 위 목록에 넣지 않은 것도 같은 이유입니다.</li><li>관련 문서가 아예 없는 항목도 제외했습니다. 하위 세션 요약에 없는 세 시점, Pilot을 정식 규칙으로 올리는 순서, 하위 세션 요약의 새 위치, 기억 메모 카드에만 있는 다짐 세 가지입니다.</li><li>검수 1과 검수 2의 지적 가운데 탭을 잘못 적은 것(베르단디를 「DPM 대표」로 적은 것 등)은 탭에서 이미 수정했거나 수정 중이라 제외했습니다.</li><li>12-09 아카이브 리뷰에서 추가로 발견된 세 가지(제안서 판 3의 상태 표기, <code>asa-</code> 접두사 다섯 개, 문체와 보고 대상의 옛 문서)는 탭끼리 다르게 적은 내용이라 탭을 수정해 해소했고, 목록에는 번호를 추가하지 않았습니다.</li></ul></div>
+</section>
+<section id="s-c-tab-3-words" class="doc">
+<div class="card md"><h4>불일치 확인 발화</h4>
+<ul><li>정본 작성과 불일치 확인 과정에서 한알이 말씀하신 원문을 모았습니다.</li><li>정본 탭에는 확정된 내용만 적고, 근거가 되는 발화 원문은 이 탭에 남깁니다.</li></ul>
+<h5>정본 구성</h5>
+<ul><li>12-09 00:3x: 「이건 그냥 그동안의 파변화된 설계 문서 모음으로 아키텍트 아카이브가 적절할듯 합니다.」 「하나 더 만들어서 정본을 제가 여러분과 만들겠습니다」</li><li>12-09 00:4x: 「탭에 불일치 목록 추가하세요. 그리고 폴더 구조는 있어야죠」</li><li>12-09 02:21(스쿨드 데스크): 「제 발화는 다른 탭으로 만들어서 거기다 옮기시고 정본에는 확정된 내용만 기술합니다.」</li><li>12-09 02:33(스쿨드 데스크): 「아 그러면 프로토콜 탭과 세션 탭을 만들어주세요.」</li><li>12-09 02:35(스쿨드 데스크): 「프로토콜 밑에도 탭이 있고 세션 밑에도 탭이 있습니다. / define , lifeCycle 또 뭐가 있어야 될까요?」</li><li>12-09 02:36(스쿨드 데스크): 「승인합니다.」 (프로토콜 하위 탭 5개: Define, Lifecycle, Delivery, Governance, Storage / 세션 하위 탭 5개: Define, Lifecycle, Runtime, Operations, Storage)</li><li>12-09 02:43(스쿨드 데스크): 「초안이라는게 사실 프로토콜 세션 폴더구조만 일단 디테일하게 만들면 되는것 같아요」</li><li>12-09 03:02(스쿨드 데스크): 「한알 말씀 탭은 맨 뒤로 보내주세요. &quot;불일치 확인 발화&quot; 로 바꿔주세요.」</li></ul>
+<h5>세션</h5>
+<ul><li>12-09 01:5x(스쿨드 데스크, 불일치 목록 확인): 「1. 노른은 따로 대신 삼위는 norn/ 프리픽스를 달아주세요.」 「2. 일단은 그렇게 합니다.」 「3. 네」</li><li>12-09 02:07(스쿨드 데스크, 불일치 목록 확인): 「3. 나」 「4. 가」</li><li>12-09 02:17, 02:18(스쿨드 데스크, 불일치 목록 확인): 「2. 가 가 더 낫지 않나요?」 「네」</li></ul>
+<h5>폴더</h5>
+<ul><li>12-09 02:07(스쿨드 데스크, 불일치 목록 확인): 「5. 이건 이미 확정 views 는 다른 의미로 예정되어 있음」 「6. 이미 var/ 로 확정함」</li></ul>
+<h5>규칙</h5>
+<ul><li>12-09 02:17(스쿨드 데스크, 불일치 목록 확인): 「1.가」</li><li>12-09 02:47(스쿨드 데스크, 프로토콜 Define): 「분류는 프로토콜의 종류를 뜻합니다.」</li><li>12-09 02:49(스쿨드 데스크, 프로토콜 Define): 「일단 초안 define 에 적용해보세요.」</li><li>12-09 02:53(스쿨드 데스크, 프로토콜 Define): 「이건 define 이 아닌것 같아요. / 그리고 구성요소도 있으면 좋을듯 해요.」 「1 2 3을 문단이라고 본다면 구분선이 있는게 좋겠습니다.」</li><li>12-09 02:56(스쿨드 데스크, 프로토콜 Define): 「네 반영해보세요.」</li></ul></div>
 </section>
 <script>
 // 덧붙임: 주소 #에 탭을 남기고 고른 탭을 탭 줄 안에 보이게 민다. 없어도 탭은 CSS로 돈다.
