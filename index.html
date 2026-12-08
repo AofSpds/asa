@@ -208,7 +208,7 @@ section.doc .md p{color:var(--fg)}
 .subtabs>.sub{display:none;min-width:0}
 </style></head><body>
 <h1>ASA 아키텍트 정본</h1>
-<p class="t" id="canon-version" title="뽑은 시각">버전 19 · 12-09 02:55 (KST)</p>
+<p class="t" id="canon-version" title="뽑은 시각">버전 20 · 12-09 02:57 (KST)</p>
 
 <input type="radio" name="tab" id="t-c-tab-1-start" checked>
 <input type="radio" name="tab" id="t-c-tab-2-draft">
@@ -266,7 +266,7 @@ section.doc .md p{color:var(--fg)}
 <h5>폴더</h5>
 <ul><li>12-09 02:07(스쿨드 데스크, 불일치 목록 확인): 「5. 이건 이미 확정 views 는 다른 의미로 예정되어 있음」 「6. 이미 var/ 로 확정함」</li></ul>
 <h5>규칙</h5>
-<ul><li>12-09 02:17(스쿨드 데스크, 불일치 목록 확인): 「1.가」</li><li>12-09 02:47(스쿨드 데스크, 프로토콜 Define): 「분류는 프로토콜의 종류를 뜻합니다.」</li><li>12-09 02:49(스쿨드 데스크, 프로토콜 Define): 「일단 초안 define 에 적용해보세요.」</li></ul></div>
+<ul><li>12-09 02:17(스쿨드 데스크, 불일치 목록 확인): 「1.가」</li><li>12-09 02:47(스쿨드 데스크, 프로토콜 Define): 「분류는 프로토콜의 종류를 뜻합니다.」</li><li>12-09 02:49(스쿨드 데스크, 프로토콜 Define): 「일단 초안 define 에 적용해보세요.」</li><li>12-09 02:53(스쿨드 데스크, 프로토콜 Define): 「이건 define 이 아닌것 같아요. / 그리고 구성요소도 있으면 좋을듯 해요.」 「1 2 3을 문단이라고 본다면 구분선이 있는게 좋겠습니다.」</li><li>12-09 02:56(스쿨드 데스크, 프로토콜 Define): 「네 반영해보세요.」</li></ul></div>
 </section>
 <section id="s-c-tab-4-protocol" class="doc">
 <div class="card md"><h4>프로토콜</h4>
@@ -278,18 +278,19 @@ section.doc .md p{color:var(--fg)}
 <input type="radio" name="sub-c-tab-4-protocol" id="u-c-tab-4-protocol-4">
 <input type="radio" name="sub-c-tab-4-protocol" id="u-c-tab-4-protocol-5">
 <div class="subnav"><label for="u-c-tab-4-protocol-1">Define</label><label for="u-c-tab-4-protocol-2">Lifecycle</label><label for="u-c-tab-4-protocol-3">Delivery</label><label for="u-c-tab-4-protocol-4">Governance</label><label for="u-c-tab-4-protocol-5">Storage</label></div>
-<div class="sub" id="v-c-tab-4-protocol-1"><div class="card md"><ul><li>아래 내용은 <b>초안</b>입니다(한알 12-09 02:49 요청으로 먼저 반영). 이미 확정된 항목은 상태에 「확정」으로 표시했습니다.</li></ul>
-<p><b>1. 프로토콜의 정의 (초안)</b></p>
-<div class="scroll"><table><tr><th class="s">항목</th><th class="s">내용</th><th class="s">상태</th></tr><tr><td class="s">프로토콜</td><td>세션이 현재 맡은 임무 자체를 제외하고 지켜야 하는 규칙, 기준, 작업 요령을 하나로 관리하는 체계입니다.</td><td class="s">초안</td></tr><tr><td class="s">조항(Clause)</td><td>독립적으로 생성, 변경, 종료되는 프로토콜 한 건의 단위입니다. 규칙 하나는 조항 하나로 둡니다.</td><td class="s">초안</td></tr><tr><td class="s">커런트(Current)</td><td>현재 효력이 있는 조항만 역할과 위치별로 모아 만든 유효 규칙 묶음입니다.</td><td class="s">초안</td></tr><tr><td class="s">프로토콜 밖 항목</td><td>현재 임무 자체, 자주 바뀌는 운영 값(계정, 모델, 잔량 등은 별도 값 표), 한알 말씀 원문 자체(말씀 기록에 보관)는 넣지 않습니다.</td><td class="s">초안</td></tr><tr><td class="s">기본 원칙</td><td>모든 프로토콜은 시한(날짜 또는 사건)을 가지며, 하나의 ledger와 양식, lifecycle로 관리합니다.</td><td class="s">초안</td></tr><tr><td class="s">도메인과 프로젝트 구분</td><td>폴더 층이 아니라 tag(위치 번호)로 구분합니다.</td><td class="s">임시 승인</td></tr></table></div>
-<p><b>2. 프로토콜의 분류 — 종류 3가지 (초안)</b></p>
-<p>「분류」는 프로토콜의 종류를 뜻합니다. 누가 언제 받느냐에 따라 세 종류로 나눕니다.</p>
-<div class="scroll"><table><tr><th class="s">분류 (종류)</th><th class="s">적용 대상</th><th class="s">주입 시점</th><th class="s">성격</th></tr><tr><td class="s">글로벌 상시 프로토콜</td><td class="s">모든 세션</td><td class="s">세션 열 때 항상 주입</td><td class="s">ASA 전체 공통 의무와 금지</td></tr><tr><td class="s">도메인별, 역할별 프로토콜</td><td class="s">해당 도메인, 프로젝트, 역할</td><td class="s">세션 열 때 해당 위치만 주입</td><td class="s">특정 층과 역할의 상시 규칙</td></tr><tr><td class="s">작업별 노하우</td><td class="s">해당 작업을 맡은 세션</td><td class="s">일을 맡길 때 작업지시서에 첨부</td><td>반복 작업 절차와 요령(따름 = 의무, 참고 = 요령)</td></tr></table></div>
-<ul><li>분류 단계에서 프로토콜에 해당하지 않는 항목은 「운영 값」이나 「규칙 아님」으로 걸러냅니다.</li></ul>
-<p><b>3. 다루는 영역 — 9개 (초안)</b></p>
-<p>각 조항은 아래 9개 영역 가운데 하나에 속합니다.</p>
-<ol><li>규칙 자체</li><li>결정, 승인, 허락 범위</li><li>기록과 쓰기 범위</li><li>한알께 보내는 메시지</li><li>세션 간 메시지</li><li>세션 열기, 닫기, succession</li><li>작업 방법</li><li>schedule(예약)</li><li>역할과 조직</li></ol>
-<p><b>4. 상태와 우선순위</b></p>
-<div class="scroll"><table><tr><th class="s">항목</th><th class="s">내용</th><th class="s">상태</th></tr><tr><td class="s">상태 (6가지)</td><td>초안, <code>pilot</code>(정식 규칙 전 시범 운영), 발효, 대체, 만료, 폐지. <code>pilot</code>을 여섯 번째 상태로 추가합니다.</td><td class="s">확정</td></tr><tr><td class="s">우선순위</td><td>충돌 시 상위(넓은) 층이 우선하며, 같은 층 안에서는 「으뜸」과 「버금」 두 단계로 나눕니다.</td><td class="s">초안</td></tr></table></div></div></div>
+<div class="sub" id="v-c-tab-4-protocol-1"><div class="card md"><ul><li>아래 내용은 <b>초안</b>입니다(이미 확정된 항목은 상태에 「확정」으로 표시).</li></ul>
+<p><b>1. 정의 (초안)</b></p>
+<p>프로토콜은 ASA 안의 모든 세션이 <b>현재 맡은 임무 자체를 제외하고 따르거나 참고해야 하는 규칙과 작업 기준</b>입니다.</p>
+<ul><li>세션에 전달되는 내용 가운데 지금 맡은 임무 자체와 수시로 바뀌는 운영 값(계정, 모델, 사용량 등)을 뺀 모든 기준이 프로토콜에 속합니다.</li><li>프로토콜은 <b>조항(Clause)</b> 단위로 독립 관리하며, 현재 효력이 있는 조항만 역할과 위치별로 모은 묶음을 <b>커런트(Current)</b>라고 부릅니다.</li></ul>
+<hr>
+<p><b>2. 구성 요소 (초안)</b></p>
+<p>프로토콜 한 건(조항)은 아래 요소로 이루어집니다.</p>
+<div class="scroll"><table><tr><th class="s">구성 요소</th><th class="s">역할</th><th class="s">값과 예시</th><th class="s">상태</th></tr><tr><td class="s">식별 (ID, 이름)</td><td class="s">조항을 고유하게 구분</td><td class="s">고유 번호, 짧은 제목</td><td class="s">초안</td></tr><tr><td class="s">분류 (종류)</td><td class="s">누가 언제 받는 프로토콜인지 구분</td><td>글로벌 상시, 도메인별/역할별, 작업별 노하우</td><td class="s">초안</td></tr><tr><td class="s">적용 범위 (층, 대상)</td><td class="s">적용되는 층과 역할 지정</td><td>공통/ASA/도메인/프로젝트, 전체 또는 특정 역할</td><td class="s">초안</td></tr><tr><td class="s">주입 방식 (Inject)</td><td class="s">세션에 적용되는 경로 지정</td><td>상시 문맥(<code>context</code>), 작업(<code>task</code>), 설정(<code>config</code>), <code>hook</code>, 보기(<code>view</code>)</td><td class="s">초안</td></tr><tr><td class="s">본문 (Body)</td><td class="s">지켜야 할 규칙이나 작업 절차</td><td>의무(따름) 또는 요령(참고), 본문 지문(hash)</td><td class="s">초안</td></tr><tr><td class="s">우선순위 (Priority)</td><td class="s">충돌 시 먼저 따를 기준</td><td>상위 층 우선, 같은 층 내 「으뜸」과 「버금」</td><td class="s">초안</td></tr><tr><td class="s">상태 (Status)</td><td class="s">조항의 현재 생애 단계</td><td>초안, <code>pilot</code>, 발효, 대체, 만료, 폐지</td><td class="s">확정</td></tr><tr><td class="s">시한과 재검토</td><td class="s">영구 방치를 막는 유효 조건</td><td class="s">만료 날짜나 사건, 시한 근거, 다시 볼 날</td><td class="s">초안</td></tr><tr><td class="s">승인과 근거</td><td class="s">승인 주체와 출처 말씀 추적</td><td>한알 승인 또는 층 관리자 합의, 근거 원문 참조</td><td class="s">초안</td></tr><tr><td class="s">관계 (Relations)</td><td class="s">다른 조항과의 연결</td><td class="s">대체, 참조, 예외, 의존</td><td class="s">초안</td></tr></table></div>
+<hr>
+<p><b>3. 분류 — 종류 3가지 (초안)</b></p>
+<p>「분류」는 프로토콜의 종류를 뜻합니다.</p>
+<div class="scroll"><table><tr><th class="s">분류 (종류)</th><th class="s">적용 대상</th><th class="s">주입 시점</th><th class="s">성격</th></tr><tr><td class="s">글로벌 상시 프로토콜</td><td class="s">모든 세션</td><td class="s">세션 열 때 항상 주입</td><td class="s">ASA 전체 공통 의무와 금지</td></tr><tr><td class="s">도메인별, 역할별 프로토콜</td><td class="s">해당 도메인, 프로젝트, 역할</td><td class="s">세션 열 때 해당 위치만 주입</td><td class="s">특정 층과 역할의 상시 규칙</td></tr><tr><td class="s">작업별 노하우</td><td class="s">해당 작업을 맡은 세션</td><td class="s">일을 맡길 때 작업지시서에 첨부</td><td class="s">반복 작업 절차(따름)와 요령(참고)</td></tr></table></div>
+<ul><li>분류 단계에서 프로토콜에 해당하지 않는 항목은 「운영 값」이나 「규칙 아님」으로 걸러냅니다.</li></ul></div></div>
 <div class="sub" id="v-c-tab-4-protocol-2"><div class="card md"><ul><li>아직 확정된 내용이 없습니다.</li></ul></div></div>
 <div class="sub" id="v-c-tab-4-protocol-3"><div class="card md"><ul><li>아직 확정된 내용이 없습니다.</li></ul></div></div>
 <div class="sub" id="v-c-tab-4-protocol-4"><div class="card md"><ul><li>아직 확정된 내용이 없습니다.</li></ul></div></div>
