@@ -284,18 +284,22 @@ nav label[for=t-tree]::before{left:14px;right:14px;top:-8px;bottom:auto;border-l
 section{grid-column:2;grid-row:5}
 }
 #t-d-00-index:checked~nav label[for=t-d-00-index]{background:var(--tab-on)}#t-d-01-folders-files:checked~nav label[for=t-d-01-folders-files]{background:var(--tab-on)}#t-d-02-common-rules:checked~nav label[for=t-d-02-common-rules]{background:var(--tab-on)}#t-d-03-protocol-assembly:checked~nav label[for=t-d-03-protocol-assembly]{background:var(--tab-on)}#t-d-04-session-lifecycle:checked~nav label[for=t-d-04-session-lifecycle]{background:var(--tab-on)}#t-d-05-board-delivery:checked~nav label[for=t-d-05-board-delivery]{background:var(--tab-on)}#t-d-06-schedule-status:checked~nav label[for=t-d-06-schedule-status]{background:var(--tab-on)}#t-d-07-env-values:checked~nav label[for=t-d-07-env-values]{background:var(--tab-on)}#t-d-08-project-flow:checked~nav label[for=t-d-08-project-flow]{background:var(--tab-on)}#t-d-09-migration:checked~nav label[for=t-d-09-migration]{background:var(--tab-on)}#t-d-10-open-items:checked~nav label[for=t-d-10-open-items]{background:var(--tab-on)}#t-d-11-other-ledgers:checked~nav label[for=t-d-11-other-ledgers]{background:var(--tab-on)}#t-d-12-glossary:checked~nav label[for=t-d-12-glossary]{background:var(--tab-on)}@media(min-width:1100px){#t-d-00-index:checked~nav label[for=t-d-00-index]{box-shadow:inset 3px 0 0 var(--accent)}#t-d-01-folders-files:checked~nav label[for=t-d-01-folders-files]{box-shadow:inset 3px 0 0 var(--accent)}#t-d-02-common-rules:checked~nav label[for=t-d-02-common-rules]{box-shadow:inset 3px 0 0 var(--accent)}#t-d-03-protocol-assembly:checked~nav label[for=t-d-03-protocol-assembly]{box-shadow:inset 3px 0 0 var(--accent)}#t-d-04-session-lifecycle:checked~nav label[for=t-d-04-session-lifecycle]{box-shadow:inset 3px 0 0 var(--accent)}#t-d-05-board-delivery:checked~nav label[for=t-d-05-board-delivery]{box-shadow:inset 3px 0 0 var(--accent)}#t-d-06-schedule-status:checked~nav label[for=t-d-06-schedule-status]{box-shadow:inset 3px 0 0 var(--accent)}#t-d-07-env-values:checked~nav label[for=t-d-07-env-values]{box-shadow:inset 3px 0 0 var(--accent)}#t-d-08-project-flow:checked~nav label[for=t-d-08-project-flow]{box-shadow:inset 3px 0 0 var(--accent)}#t-d-09-migration:checked~nav label[for=t-d-09-migration]{box-shadow:inset 3px 0 0 var(--accent)}#t-d-10-open-items:checked~nav label[for=t-d-10-open-items]{box-shadow:inset 3px 0 0 var(--accent)}#t-d-11-other-ledgers:checked~nav label[for=t-d-11-other-ledgers]{box-shadow:inset 3px 0 0 var(--accent)}#t-d-12-glossary:checked~nav label[for=t-d-12-glossary]{box-shadow:inset 3px 0 0 var(--accent)}}
-.docnav{display:flex;gap:4px;width:max-content;max-width:100%;overflow-x:auto;scrollbar-width:none;margin:0 0 8px;padding:4px;background:var(--card);border:1px solid var(--edge);border-radius:10px}
+.topbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 8px}
+.docnav{display:flex;gap:4px;width:max-content;max-width:100%;overflow-x:auto;scrollbar-width:none;margin:0;padding:4px;background:var(--card);border:1px solid var(--edge);border-radius:10px}
 .docnav::-webkit-scrollbar{display:none}
 .docnav a{flex:none;padding:8px 16px;border-radius:7px;color:var(--dim);font-size:.9375rem;font-weight:600;line-height:1.5;text-decoration:none;white-space:nowrap}
 .docnav a:hover{color:var(--fg);background:rgba(255,255,255,.05)}
 .docnav a[aria-current=page]{color:var(--on-accent);background:var(--accent);font-weight:700}
+.dlnav{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.dlnav a{flex:none;padding:6px 12px;border:1px solid var(--edge);border-radius:8px;background:var(--card);color:var(--dim);font-size:.875rem;font-weight:600;line-height:1.5;text-decoration:none;white-space:nowrap}
+.dlnav a:hover{color:var(--fg);border-color:var(--accent);background:rgba(255,255,255,.05)}
 .lead{margin:0 0 10px}
-@media(min-width:1100px){.docnav,.lead{grid-column:1/-1}}
+@media(min-width:1100px){.topbar,.lead{grid-column:1/-1}}
 
 </style></head><body>
-<div class="docnav" role="navigation" aria-label="문서"><a href="./">아키텍트 정본</a><a href="design.html" aria-current="page">상세 설계 문서</a></div>
+<div class="topbar"><div class="docnav" role="navigation" aria-label="문서"><a href="./">아키텍트 정본</a><a href="design.html" aria-current="page">상세 설계 문서</a></div><div class="dlnav" aria-label="마크다운 내려받기"><a href="ASA_requirements.md" download="ASA_requirements.md">요구사항 .md</a><a href="ASA_canon.md" download="ASA_canon.md">정본 .md</a><a href="ASA_design.md" download="ASA_design.md">설계 .md</a></div></div>
 <h1>ASA 상세 설계 문서</h1>
-<p class="t" id="design-version" title="뽑은 시각">버전 24 · 12-10 10:13 (KST)</p>
+<p class="t" id="design-version" title="뽑은 시각">버전 25 · 12-10 11:38 (KST)</p>
 <div class="lead"><p class="t">초안 · 리뷰/검수 진행 중 · 스쿨드 설계 폴더의 장 글을 그대로 보임 · 확정된 기준은 「아키텍트 정본」</p><ul class="legend" aria-label="상태 표시"><li><span class="mk m-set">확정</span></li><li><span class="mk m-prov">임시 승인</span></li><li><span class="mk m-wait">승인 대기</span></li><li><span class="mk m-pilot">Pilot</span></li><li><span class="mk m-draft">초안</span></li><li><span class="mk m-unk">미확인</span></li><li><span class="mk m-open">결정 전</span></li></ul></div>
 <input type="radio" name="tab" id="t-d-00-index" checked>
 <input type="radio" name="tab" id="t-d-01-folders-files">
